@@ -1,2 +1,12 @@
-# Chhaya-portfolio
-My personal portfolio website showcasing my skills, projects, education, certifications, and contact information. Built using HTML, CSS, and JavaScript."
+# Chhaya Pandey - Portfolio
+
+A personal portfolio website showcasing my skills, projects, education, and certifications.
+
+## Live Portfolio
+
+https://gregarious-nasturtium-50feb2.netlify.app
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
