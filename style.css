@@ -838,3 +838,183 @@ nav a:hover {
     margin-top: 8px;
 }
 
+/* =================================
+   ELEGANT PORTFOLIO ANIMATIONS
+================================= */
+
+/* Smooth hero entrance */
+.hero-content {
+    animation: fadeSlideUp 0.9s ease both;
+}
+
+.hero-image {
+    animation: fadeSlideIn 1s ease both;
+}
+
+/* Keyframes */
+@keyframes fadeSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeSlideIn {
+    from {
+        opacity: 0;
+        transform: translateX(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Scroll reveal */
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Staggered card animations */
+.skill-card,
+.project-card,
+.contact-card,
+.certificate-card {
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease,
+                border-color 0.35s ease;
+}
+
+.skill-card:hover,
+.project-card:hover,
+.contact-card:hover,
+.certificate-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(139, 92, 246, 0.13);
+}
+
+/* Smooth navigation */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Accessibility: respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+#tech-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.7;
+}
+
+/* Keep website content above animation */
+header,
+main,
+footer {
+    position: relative;
+    z-index: 1;
+}
+
+/* =================================
+   PROFESSIONAL TECH NETWORK BACKGROUND
+================================= */
+
+
+/* =========================================
+   FINAL TECHNOLOGY BACKGROUND FIX
+========================================= */
+
+body {
+    position: relative;
+    isolation: isolate;
+
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(124, 58, 237, 0.16),
+            transparent 32%
+        ),
+        linear-gradient(
+            135deg,
+            #080b18,
+            #11152b
+        ) !important;
+}
+
+/* Full-screen network canvas */
+#tech-background {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.8;
+}
+
+/* Keep content above the animation */
+header,
+main,
+footer {
+    position: relative;
+    z-index: 1;
+}
+
+/* Let the network show through the sections */
+.hero,
+.about-section,
+.skills-section,
+.projects-section,
+.contact-section,
+.certificates-section {
+    background: transparent !important;
+}
+
+/* Keep navigation readable */
+header {
+    background: rgba(8, 11, 24, 0.92);
+}
+
+/* Keep cards readable */
+.detail-card,
+.skill-card,
+.project-card,
+.contact-card,
+.contact-form,
+.certificate-card {
+    background: rgba(21, 23, 42, 0.92);
+}
+
+/* Keep footer readable */
+footer {
+    background: rgba(5, 7, 18, 0.95);
+}
